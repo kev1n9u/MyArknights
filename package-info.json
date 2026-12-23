@@ -1,0 +1,50 @@
+{
+  "package": "MyArknights",
+  "version": "0.53.0-alpha.1",
+  "archive": "MyArknights-v0.53.0-alpha.1-source.zip",
+  "bytes": 447096974,
+  "sha256": "eec9f8c26867982790fef0e0fcf2c54f8a5a3e4ae70c1ef27aa773bedf8442c7",
+  "fileCount": 5348,
+  "groups": {
+    "(root)": {
+      "files": 11,
+      "bytes": 464630
+    },
+    "Ark-Models-main": {
+      "files": 2742,
+      "bytes": 627891507
+    },
+    "assets": {
+      "files": 1,
+      "bytes": 432254
+    },
+    "design": {
+      "files": 20,
+      "bytes": 3877818
+    },
+    "reports": {
+      "files": 6,
+      "bytes": 720857
+    },
+    "resources": {
+      "files": 853,
+      "bytes": 45940647
+    },
+    "scripts": {
+      "files": 16,
+      "bytes": 90793
+    },
+    "src": {
+      "files": 84,
+      "bytes": 7741164
+    },
+    "story": {
+      "files": 1579,
+      "bytes": 36213010
+    },
+    "tests": {
+      "files": 36,
+      "bytes": 214830
+    }
+  }
+}
